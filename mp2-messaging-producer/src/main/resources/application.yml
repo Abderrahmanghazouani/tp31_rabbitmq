@@ -1,0 +1,16 @@
+app:
+  message: message succesfuly sent
+
+spring:
+  application:
+    name: microservices-messaging-producer
+  rabbitmq:
+    host: localhost
+    username: guest
+    password: guest
+    port: 5672            # AMQP (15672 = interface web uniquement)
+    exchange: user.exchange
+    routingkey: user.routingkey
+
+server:
+  port: 8082              # l'énoncé utilise 8081, mais 8081 est déjà pris par Jenkins (TP30)
